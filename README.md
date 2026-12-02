@@ -48,6 +48,9 @@ The project investigates the generalization of three semantic segmentation archi
 📊 **Detailed results:** `results/`  
 📄 **License:** MIT
 
+🔗 [View repository](https://github.com/NOUR479/polyp-seg-main)
+
+
 *Research prototype for educational and research purposes only. Not a medical device; not intended for diagnosis or clinical use.*
 
 ---
