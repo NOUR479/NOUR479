@@ -1,167 +1,151 @@
-# Hi, I'm Nourelhouda Louhichi 👋
+# Nourelhouda Louhichi
 
-### Software Engineering Student | AI & Machine Learning | LLMs | Full-Stack Development
+**Software Engineering Student | AI & Machine Learning | LLM Applications | Full-Stack Development**
 
-I'm a Software Engineering student at **ISSAT Sousse, Tunisia**, passionate about building intelligent applications and reliable software systems.
+Software Engineering student at **ISSAT Sousse (Tunisia)**, building intelligent applications and reliable software systems. My work sits at the intersection of **Deep Learning, Computer Vision, LLM-powered applications and Software Engineering**, and I take projects from experimentation and rigorous model evaluation to practical, interactive applications.
 
-My interests lie at the intersection of **Artificial Intelligence, Deep Learning, LLM-powered applications, Computer Vision, and Software Engineering**. I enjoy taking projects from experimentation and model evaluation to practical, interactive applications.
-
-- 🎓 **Education:** Software Engineering — ISSAT Sousse, Tunisia
-- 🤖 **AI & Research:** Machine Learning, Deep Learning, Computer Vision, LLM integration, and RAG
-- 💻 **Development:** Python, backend systems, REST APIs, and full-stack applications
-- 🧪 **Engineering practices:** Model evaluation, automated testing, reproducibility, and software reliability
-- 🌍 **Languages:** Tunisian Arabic, French, and English
-- 🚀 **Current goal:** Seeking a 4–6 month end-of-studies internship (PFE) in AI, LLMs, or Software Engineering for 2027
-- 🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nourelhouda-louhichi-736857283)
+| | |
+|---|---|
+| **Education** | Software Engineering, ISSAT Sousse (Tunisia) |
+| **Focus** | Machine Learning, Deep Learning, Computer Vision, Time-Series Forecasting, LLM integration, RAG |
+| **Development** | Python, backend systems, REST APIs, full-stack applications |
+| **Practices** | Model evaluation, automated testing, reproducibility, software reliability |
+| **Languages** | Tunisian Arabic, French, English |
+| **Currently seeking** | 4 to 6 month end-of-studies internship (PFE) in AI, LLMs or Software Engineering, 2027 |
+| **Contact** | [LinkedIn](https://www.linkedin.com/in/nourelhouda-louhichi-736857283) |
 
 ---
 
-## 🚀 Featured Projects
+## Projects at a Glance
 
-### 🧬 Polyp Segmentation in Colonoscopy — Computer Vision
+| Project | Domain | Main stack |
+|---|---|---|
+| [Polyp Segmentation](https://github.com/NOUR479/polyp-seg-main) | Computer Vision | PyTorch, SegFormer, U-Net, ONNX, Gradio |
+| [Diabetes Readmission Prediction](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience) | Machine Learning | scikit-learn, SHAP, imbalanced-learn |
+| [GRU Temperature Forecasting](https://github.com/NOUR479/GRU-Deep-Learning) | Deep Learning, Time Series | TensorFlow/Keras, GRU |
+| [CodeGuardian AI](https://github.com/NOUR479/CodeGuardian) | LLM Applications | Gemini API, Streamlit |
+| [KidsCamp](https://github.com/NOUR479/KidsCamp) | Mobile | Kotlin, Android Studio |
+| [Event Reservation API](https://github.com/NOUR479/event-reservation-api) | Backend | PHP, REST |
+| [My-Shop](https://github.com/NOUR479/My-Shop) | Full-Stack | React, Node.js, PostgreSQL |
 
-A deep learning research prototype developed as part of the third-year Software Engineering cycle at ISSAT Sousse, in collaboration with **Ranim Rtimi**.
+---
 
-The project investigates the generalization of three semantic segmentation architectures for colorectal polyp segmentation using **Kvasir-SEG** for training and multiple external datasets for evaluation.
+## Featured Projects
 
-**Key contributions and features**
-- Trained and compared **SegFormer (MiT-B2), U-Net (ResNet-34), and U-Net++ (ResNet-34)**.
-- Evaluated generalization on CVC-ClinicDB, CVC-ColonDB, and ETIS-Larib, datasets not used for training.
-- Assessed segmentation quality using Dice, IoU, sensitivity, precision, and bootstrap confidence intervals.
-- Built an interactive **Gradio application** for image segmentation, side-by-side model comparison, ground-truth visualization, and video segmentation.
-- Exported models to ONNX and validated numerical consistency against PyTorch, with a maximum reported logit difference of approximately \(10^{-4}\).
+### Polyp Segmentation in Colonoscopy | Computer Vision
+
+Deep learning research prototype developed during the third-year Software Engineering cycle at ISSAT Sousse, in collaboration with **Ranim Rtimi**. It studies how well three semantic segmentation architectures generalize for colorectal polyp segmentation, training on **Kvasir-SEG** and evaluating on external datasets.
+
+**Contributions**
+- Trained and compared **SegFormer (MiT-B2), U-Net (ResNet-34) and U-Net++ (ResNet-34)**.
+- Evaluated generalization on CVC-ClinicDB, CVC-ColonDB and ETIS-Larib, none of which were used for training.
+- Measured segmentation quality with Dice, IoU, sensitivity, precision and bootstrap confidence intervals.
+- Built an interactive **Gradio application** for image segmentation, side-by-side model comparison, ground-truth visualization and video segmentation.
+- Exported models to ONNX and validated numerical consistency against PyTorch (maximum reported logit difference of about 1e-4).
 - Supported inference with PyTorch or ONNX Runtime.
 
-**ETIS-Larib external evaluation — 196 images**
+**External evaluation on ETIS-Larib (196 images)**
 
 | Model | Dice (95% CI) | IoU | FPS |
 |---|---:|---:|---:|
-| SegFormer-B2 | **0.738 (0.695–0.776)** | **0.649** | 58 |
-| U-Net (ResNet-34) | 0.677 (0.628–0.726) | 0.608 | **92** |
-| U-Net++ (ResNet-34) | 0.669 (0.618–0.716) | 0.590 | 48 |
+| SegFormer-B2 | **0.738 (0.695-0.776)** | **0.649** | 58 |
+| U-Net (ResNet-34) | 0.677 (0.628-0.726) | 0.608 | **92** |
+| U-Net++ (ResNet-34) | 0.669 (0.618-0.716) | 0.590 | 48 |
 
-*Key finding:* SegFormer achieved the strongest Dice and IoU scores on the external evaluation dataset, while U-Net offered the highest inference speed.
+**Key finding:** SegFormer achieved the strongest Dice and IoU on the external dataset, while U-Net offered the highest inference speed.
 
-**Technologies:** Python · PyTorch · CUDA · SegFormer · U-Net · U-Net++ · ONNX · ONNX Runtime · Gradio · OpenCV · Albumentations · NumPy · FFmpeg · Jupyter · Google Colab
+**Technologies:** Python, PyTorch, CUDA, SegFormer, U-Net, U-Net++, ONNX, ONNX Runtime, Gradio, OpenCV, Albumentations, NumPy, FFmpeg, Jupyter, Google Colab
 
-🎬 **Demo:** `app_demo_small.mp4`  
-📊 **Detailed results:** `results/`  
-📄 **License:** MIT
-
-🔗 [View repository](https://github.com/NOUR479/polyp-seg-main)
-
+**Resources:** demo `app_demo_small.mp4`, detailed results in `results/`, MIT license | [Repository](https://github.com/NOUR479/polyp-seg-main)
 
 *Research prototype for educational and research purposes only. Not a medical device; not intended for diagnosis or clinical use.*
 
 ---
 
-### 🏥 Diabetes Readmission Prediction — Machine Learning
+### Diabetes Readmission Prediction | Machine Learning
 
-An end-to-end machine learning study investigating the prediction of 30-day hospital readmission among diabetic patients using **101,766 hospital encounters from 130 US hospitals**.
+End-to-end study of 30-day hospital readmission among diabetic patients, using **101,766 hospital encounters from 130 US hospitals**.
 
-**Key features**
-- Developed a leakage-aware evaluation workflow with patient-level splitting and cross-validated model selection.
-- Explored probability calibration and bootstrap confidence intervals.
-- Evaluated clinical usefulness using decision curve analysis.
-- Investigated model explainability with SHAP and conducted subgroup fairness analysis.
-- Included additional analyses for length-of-stay regression and K-Means patient segmentation.
+**Contributions**
+- Designed a leakage-aware evaluation workflow with patient-level splitting and cross-validated model selection.
+- Studied probability calibration and bootstrap confidence intervals.
+- Assessed clinical usefulness with decision curve analysis.
+- Analyzed model explainability with SHAP and ran a subgroup fairness analysis.
+- Added length-of-stay regression and K-Means patient segmentation.
 
-**Technologies:** Python · scikit-learn · imbalanced-learn · SHAP · Pandas · Jupyter · Google Colab
+**Technologies:** Python, scikit-learn, imbalanced-learn, SHAP, Pandas, Jupyter, Google Colab
 
-🔗 [View repository](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience)
+[Repository](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience)
 
 ---
 
-### 🛡️ CodeGuardian AI — AI-Assisted Code Analysis
+### GRU Temperature Forecasting | Deep Learning, Time Series
 
-An AI-powered Python debugging application using the Google Gemini API to help developers identify potential bugs and generate actionable corrections.
+Univariate temperature forecasting with a **Gated Recurrent Unit (GRU)** network in TensorFlow/Keras. The project studies how a recurrent network uses a hidden state and gating to learn temporal dependencies, and treats evaluation with the same rigor as modelling.
 
-**Key features**
+**Contributions**
+- Converted the series into supervised samples with a **30-step sliding window**, using a chronological train/test split to respect temporal order.
+- Normalized the data with `MinMaxScaler` and reported errors in the original unit (degrees Celsius).
+- Trained a **GRU(32) + Dense(1)** model with the Adam optimizer and MSE loss.
+- Evaluated with **MAE, MSE and RMSE** and compared against a naive baseline, with actual-vs-predicted visualization.
+- Documented the GRU mechanics (update and reset gates), the main hyperparameters, and a reproducible terminal-based setup.
+
+**Technologies:** Python, TensorFlow/Keras, NumPy, Pandas, scikit-learn, Matplotlib, Jupyter
+
+[Repository](https://github.com/NOUR479/GRU-Deep-Learning)
+
+---
+
+### CodeGuardian AI | AI-Assisted Code Analysis
+
+AI-powered Python debugging application built on the Google Gemini API, helping developers find potential bugs and generate actionable corrections.
+
+**Contributions**
 - Analyzes Python code and returns structured JSON diagnostics.
-- Identifies potential issues and explains their causes.
-- Generates suggested fixes and automated test cases.
-- Executes configured tests to help validate proposed corrections.
-- Provides an interactive Streamlit dashboard and JSON report export.
+- Explains the likely cause of each issue and proposes fixes.
+- Generates automated test cases and runs configured tests to help validate proposed corrections.
+- Provides an interactive Streamlit dashboard with JSON report export.
 
-**Technologies:** Python · Google Gemini API · Streamlit · JSON · Automated Testing
+**Technologies:** Python, Google Gemini API, Streamlit, JSON, Automated Testing
 
-🔗 [View repository](https://github.com/NOUR479/CodeGuardian)
-
----
-
-### 📱 KidsCamp — Android Application
-
-An Android application developed as part of a Software Engineering project, with a focus on mobile interface design and application functionality.
-
-**Technologies:** Kotlin · Android Studio · XML Layouts
-
-🔗 [View repository](https://github.com/NOUR479/KidsCamp)
+[Repository](https://github.com/NOUR479/CodeGuardian)
 
 ---
 
-### 🌐 Event Reservation API — Backend Development
+### Other Projects
 
-A backend project focused on event reservation functionality, exploring API development and the organization of application services.
-
-**Technologies:** PHP · REST API Concepts
-
-🔗 [View repository](https://github.com/NOUR479/event-reservation-api)
+- **KidsCamp | Android application.** Mobile interface design and application functionality. *Kotlin, Android Studio, XML Layouts.* [Repository](https://github.com/NOUR479/KidsCamp)
+- **Event Reservation API | Backend.** Event reservation functionality, API development and organization of application services. *PHP, REST concepts.* [Repository](https://github.com/NOUR479/event-reservation-api)
+- **My-Shop | Full-stack e-commerce.** Online shopping application combining a frontend, backend services and relational data management. *JavaScript, React, Node.js, PostgreSQL.* [Repository](https://github.com/NOUR479/My-Shop)
 
 ---
 
-### 🛍️ My-Shop — Full-Stack E-Commerce
+## Technical Skills
 
-A web application project focused on online shopping functionality, combining frontend development with backend services and relational data management.
-
-**Technologies:** JavaScript · React · Node.js · PostgreSQL
-
-🔗 [View repository](https://github.com/NOUR479/My-Shop)
-
----
-
-## 🧰 Technical Skills
-
-**Programming Languages**
-
-Python · Java · Kotlin · JavaScript · TypeScript · PHP · C# · SQL
-
-**Artificial Intelligence & Data Science**
-
-Machine Learning · Deep Learning · Computer Vision · Semantic Segmentation · LLM Integration · RAG Fundamentals · Google Gemini API · scikit-learn · SHAP · Model Evaluation
-
-**AI Application Development**
-
-Structured LLM Outputs · Prompt Engineering · AI-Powered Applications · Model Inference · PyTorch · ONNX · ONNX Runtime
-
-**Web & Backend Development**
-
-React · Node.js · REST APIs · PHP · Streamlit · PostgreSQL · Full-Stack Development
-
-**Mobile Development**
-
-Android · Kotlin · Android Studio
-
-**Tools & Engineering Practices**
-
-Git · GitHub · Docker Fundamentals · Automated Testing · API Integration · Environment Variables · Jupyter · Google Colab · CUDA
+| Area | Skills |
+|---|---|
+| **Programming languages** | Python, Java, Kotlin, JavaScript, TypeScript, PHP, C#, SQL |
+| **AI and data science** | Machine Learning, Deep Learning, Computer Vision, Semantic Segmentation, Time-Series Forecasting, Recurrent Neural Networks (GRU), LLM integration, RAG fundamentals, scikit-learn, SHAP, model evaluation |
+| **AI frameworks and deployment** | PyTorch, TensorFlow/Keras, ONNX, ONNX Runtime, Google Gemini API, structured LLM outputs, prompt engineering, model inference |
+| **Web and backend** | React, Node.js, REST APIs, PHP, Streamlit, PostgreSQL, full-stack development |
+| **Mobile** | Android, Kotlin, Android Studio |
+| **Tools and practices** | Git, GitHub, Docker fundamentals, automated testing, API integration, environment variables, Jupyter, Google Colab, CUDA |
 
 ---
 
-## 📌 What I'm Working Toward
+## Goals
 
-- Building practical AI applications that solve real-world problems.
-- Exploring LLM-powered systems, retrieval-augmented generation (RAG), and AI-assisted development.
-- Improving my understanding of deep learning architectures and reliable model evaluation.
-- Developing software with an emphasis on maintainability, testing, reproducibility, and performance.
-- Pursuing a PFE internship where I can contribute to challenging AI or Software Engineering projects.
+- Build practical AI applications that solve real-world problems.
+- Explore LLM-powered systems, retrieval-augmented generation (RAG) and AI-assisted development.
+- Deepen my understanding of deep learning architectures and reliable model evaluation.
+- Write software that is maintainable, tested, reproducible and performant.
+- Join a PFE internship on challenging AI or Software Engineering projects.
 
 ---
 
-## 🤝 Let's Connect
+## Contact
 
-I'm always interested in connecting with software engineers, AI researchers, developers, and teams building useful and reliable technology.
+I am glad to connect with software engineers, researchers, developers and teams building useful and reliable technology.
 
-- 💼 **LinkedIn:** [Nourelhouda Louhichi](https://www.linkedin.com/in/nourelhouda-louhichi-736857283)
-- 🧑‍💻 **GitHub:** [NOUR479](https://github.com/NOUR479)
-
-Thanks for visiting my profile! ⭐
+- **LinkedIn:** [Nourelhouda Louhichi](https://www.linkedin.com/in/nourelhouda-louhichi-736857283)
+- **GitHub:** [NOUR479](https://github.com/NOUR479)
