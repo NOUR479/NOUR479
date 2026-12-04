@@ -1,187 +1,153 @@
-# Nourelhouda Louhichi
-<div align="center">
+<h1 align="center">Nourelhouda Louhichi</h1>
 
-**Languages**
+<p align="center">
+  <b>Software Engineering Student · AI & Machine Learning · LLM Applications · Full-Stack Development</b>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/ISSAT_Sousse-Software_Engineering-0A66C2?style=flat-square" alt="ISSAT Sousse"/>
+  <img src="https://img.shields.io/badge/PFE_2027-Ouverte_aux_opportunit%C3%A9s-2EA44F?style=flat-square" alt="PFE 2027"/>
+  <a href="https://www.linkedin.com/in/nourelhouda-louhichi-736857283"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/NOUR479"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
-**AI, Machine Learning and Data**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-**Web, Mobile and Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-</div>
-
-**Software Engineering Student | AI & Machine Learning | LLM Applications | Full-Stack Development**
-
-Software Engineering student at **ISSAT Sousse (Tunisia)**, building intelligent applications and reliable software systems. My work sits at the intersection of **Deep Learning, Computer Vision, LLM-powered applications and Software Engineering**, and I take projects from experimentation and rigorous model evaluation to practical, interactive applications.
+Étudiante en génie logiciel à l'**ISSAT Sousse (Tunisie)**. Je construis des applications intelligentes et des systèmes logiciels fiables, à l'intersection du **Deep Learning, de la Computer Vision, des applications LLM et du génie logiciel**. J'aime mener un projet de l'expérimentation et l'évaluation rigoureuse des modèles jusqu'à une application concrète et interactive.
 
 | | |
 |---|---|
-| **Education** | Software Engineering, ISSAT Sousse (Tunisia) |
-| **Focus** | Machine Learning, Deep Learning, Computer Vision, Time-Series Forecasting, LLM integration, RAG |
-| **Development** | Python, backend systems, REST APIs, full-stack applications |
-| **Practices** | Model evaluation, automated testing, reproducibility, software reliability |
-| **Languages** | Tunisian Arabic, French, English |
-| **Currently seeking** | 4 to 6 month end-of-studies internship (PFE) in AI, LLMs or Software Engineering, 2027 |
-| **Contact** | [LinkedIn](https://www.linkedin.com/in/nourelhouda-louhichi-736857283) |
+| 🎓 **Formation** | Génie logiciel, ISSAT Sousse (Tunisie) |
+| 🧠 **Domaines** | Machine Learning, Deep Learning, Computer Vision, séries temporelles, LLM, RAG |
+| 💻 **Développement** | Python, C#/.NET, backend, API REST, applications full-stack |
+| ✅ **Pratiques** | Évaluation de modèles, tests automatisés, reproductibilité, fiabilité logicielle |
+| 🌍 **Langues** | Arabe tunisien, français, anglais |
+| 🎯 **Recherche** | Stage de fin d'études (PFE) de 4 à 6 mois en IA, LLM ou génie logiciel, 2027 |
 
 ---
 
-## Projects at a Glance
+## 🚀 Projets
 
-| Project | Domain | Main stack |
-|---|---|---|
-| [Polyp Segmentation](https://github.com/NOUR479/polyp-seg-main) | Computer Vision | PyTorch, SegFormer, U-Net, ONNX, Gradio |
-| [Diabetes Readmission Prediction](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience) | Machine Learning | scikit-learn, SHAP, imbalanced-learn |
-| [GRU Temperature Forecasting](https://github.com/NOUR479/GRU-Deep-Learning) | Deep Learning, Time Series | TensorFlow/Keras, GRU |
-| [CodeGuardian AI](https://github.com/NOUR479/CodeGuardian) | LLM Applications | Gemini API, Streamlit |
-| [KidsCamp](https://github.com/NOUR479/KidsCamp) | Mobile | Kotlin, Android Studio |
-| [Event Reservation API](https://github.com/NOUR479/event-reservation-api) | Backend | PHP, REST |
-| [My-Shop](https://github.com/NOUR479/My-Shop) | Full-Stack | React, Node.js, PostgreSQL |
+### Polyp Segmentation in Colonoscopy
 
----
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
 
-## Featured Projects
+Prototype de recherche en deep learning réalisé avec **Ranim Rtimi**. Il compare la capacité de généralisation de trois architectures de segmentation sémantique pour les polypes colorectaux : entraînement sur **Kvasir-SEG**, évaluation sur des jeux de données externes.
 
-### Polyp Segmentation in Colonoscopy | Computer Vision
+- Entraînement et comparaison de **SegFormer (MiT-B2), U-Net et U-Net++ (ResNet-34)**.
+- Évaluation sur CVC-ClinicDB, CVC-ColonDB et ETIS-Larib (non utilisés à l'entraînement), avec Dice, IoU, sensibilité, précision et intervalles de confiance bootstrap.
+- Application **Gradio** : segmentation d'images et de vidéos, comparaison côte à côte des modèles.
+- Export **ONNX** validé numériquement face à PyTorch (écart maximal d'environ 1e-4).
 
-Deep learning research prototype developed during the third-year Software Engineering cycle at ISSAT Sousse, in collaboration with **Ranim Rtimi**. It studies how well three semantic segmentation architectures generalize for colorectal polyp segmentation, training on **Kvasir-SEG** and evaluating on external datasets.
-
-**Contributions**
-- Trained and compared **SegFormer (MiT-B2), U-Net (ResNet-34) and U-Net++ (ResNet-34)**.
-- Evaluated generalization on CVC-ClinicDB, CVC-ColonDB and ETIS-Larib, none of which were used for training.
-- Measured segmentation quality with Dice, IoU, sensitivity, precision and bootstrap confidence intervals.
-- Built an interactive **Gradio application** for image segmentation, side-by-side model comparison, ground-truth visualization and video segmentation.
-- Exported models to ONNX and validated numerical consistency against PyTorch (maximum reported logit difference of about 1e-4).
-- Supported inference with PyTorch or ONNX Runtime.
-
-**External evaluation on ETIS-Larib (196 images)**
-
-| Model | Dice (95% CI) | IoU | FPS |
+| Modèle (ETIS-Larib, 196 images) | Dice (IC 95 %) | IoU | FPS |
 |---|---:|---:|---:|
 | SegFormer-B2 | **0.738 (0.695-0.776)** | **0.649** | 58 |
 | U-Net (ResNet-34) | 0.677 (0.628-0.726) | 0.608 | **92** |
 | U-Net++ (ResNet-34) | 0.669 (0.618-0.716) | 0.590 | 48 |
 
-**Key finding:** SegFormer achieved the strongest Dice and IoU on the external dataset, while U-Net offered the highest inference speed.
+**Résultat clé :** SegFormer obtient les meilleurs Dice et IoU en évaluation externe, U-Net est le plus rapide.
 
-**Technologies:** Python, PyTorch, CUDA, SegFormer, U-Net, U-Net++, ONNX, ONNX Runtime, Gradio, OpenCV, Albumentations, NumPy, FFmpeg, Jupyter, Google Colab
+**Stack :** PyTorch, SegFormer, U-Net, ONNX Runtime, Gradio, OpenCV, Albumentations | [Dépôt](https://github.com/NOUR479/polyp-seg-main)
 
-**Resources:** demo `app_demo_small.mp4`, detailed results in `results/`, MIT license | [Repository](https://github.com/NOUR479/polyp-seg-main)
-
-*Research prototype for educational and research purposes only. Not a medical device; not intended for diagnosis or clinical use.*
+*Prototype à visée éducative et de recherche uniquement. Ce n'est pas un dispositif médical.*
 
 ---
 
-### Diabetes Readmission Prediction | Machine Learning
+### EduQuest Island
 
-End-to-end study of 30-day hospital readmission among diabetic patients, using **101,766 hospital encounters from 130 US hospitals**.
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor_WASM-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-181_passed-2EA44F?style=flat-square)
 
-**Contributions**
-- Designed a leakage-aware evaluation workflow with patient-level splitting and cross-validated model selection.
-- Studied probability calibration and bootstrap confidence intervals.
-- Assessed clinical usefulness with decision curve analysis.
-- Analyzed model explainability with SHAP and ran a subgroup fairness analysis.
-- Added length-of-stay regression and K-Means patient segmentation.
+Jeu éducatif 3D pour enfants de 6 à 10 ans (maths, lecture, logique, sciences ; français, anglais, arabe avec support RTL), réalisé avec **Ranim Rtimi** pour la validation du module .NET. L'enfant explore une île 3D et résout des défis ; chaque réponse alimente un moteur d'apprentissage qui suit **33 compétences** et adapte la difficulté.
 
-**Technologies:** Python, scikit-learn, imbalanced-learn, SHAP, Pandas, Jupyter, Google Colab
+- Moteur d'apprentissage : maîtrise par **score Elo**, révisions espacées (**Leitner**), pratique entrelacée et difficulté adaptative.
+- **Clean Architecture** avec modèle de domaine riche, jeu piloté côté serveur et règles d'architecture vérifiées par des tests.
+- Espaces parent (tableau de bord, flux en direct via SignalR), enseignant (classes, devoirs) et administrateur (banque de questions, import CSV).
+- Monde 3D entièrement procédural (Three.js), compagnon IA optionnel pour les indices, accessibilité (police dyslexie, contraste, mouvement réduit).
+- Sécurité et vie privée : JWT, hachage PBKDF2, limitation de débit, export et suppression des données (RGPD).
+- Qualité : **181 tests automatisés**, tests de mutation (Stryker.NET), CI GitHub Actions, observabilité OpenTelemetry, 11 Architecture Decision Records.
 
-[Repository](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience)
-
----
-
-### GRU Temperature Forecasting | Deep Learning, Time Series
-
-Univariate temperature forecasting with a **Gated Recurrent Unit (GRU)** network in TensorFlow/Keras. The project studies how a recurrent network uses a hidden state and gating to learn temporal dependencies, and treats evaluation with the same rigor as modelling.
-
-**Contributions**
-- Converted the series into supervised samples with a **30-step sliding window**, using a chronological train/test split to respect temporal order.
-- Normalized the data with `MinMaxScaler` and reported errors in the original unit (degrees Celsius).
-- Trained a **GRU(32) + Dense(1)** model with the Adam optimizer and MSE loss.
-- Evaluated with **MAE, MSE and RMSE** and compared against a naive baseline, with actual-vs-predicted visualization.
-- Documented the GRU mechanics (update and reset gates), the main hyperparameters, and a reproducible terminal-based setup.
-
-**Technologies:** Python, TensorFlow/Keras, NumPy, Pandas, scikit-learn, Matplotlib, Jupyter
-
-[Repository](https://github.com/NOUR479/GRU-Deep-Learning)
+**Stack :** C# 14, .NET 10, ASP.NET Core, Blazor WebAssembly, EF Core, PostgreSQL, SignalR, OpenTelemetry, Three.js, Docker | [Dépôt](https://github.com/NOUR479/EduQuest)
 
 ---
 
-### CodeGuardian AI | AI-Assisted Code Analysis
+### Diabetes Readmission Prediction
 
-AI-powered Python debugging application built on the Google Gemini API, helping developers find potential bugs and generate actionable corrections.
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/Explicabilit%C3%A9-SHAP-8E44AD?style=flat-square)
+![Healthcare](https://img.shields.io/badge/Donn%C3%A9es-Sant%C3%A9-E11D48?style=flat-square)
 
-**Contributions**
-- Analyzes Python code and returns structured JSON diagnostics.
-- Explains the likely cause of each issue and proposes fixes.
-- Generates automated test cases and runs configured tests to help validate proposed corrections.
-- Provides an interactive Streamlit dashboard with JSON report export.
+Étude de bout en bout de la réadmission à 30 jours de patients diabétiques (**101 766 hospitalisations, 130 hôpitaux américains**).
 
-**Technologies:** Python, Google Gemini API, Streamlit, JSON, Automated Testing
+- Évaluation sans fuite de données (séparation par patient, sélection de modèle par validation croisée).
+- Calibration des probabilités, intervalles de confiance bootstrap, decision curve analysis.
+- Explicabilité (SHAP), analyse d'équité par sous-groupes, régression de la durée de séjour et segmentation K-Means.
 
-[Repository](https://github.com/NOUR479/CodeGuardian)
-
----
-
-### Other Projects
-
-- **KidsCamp | Android application.** Mobile interface design and application functionality. *Kotlin, Android Studio, XML Layouts.* [Repository](https://github.com/NOUR479/KidsCamp)
-- **Event Reservation API | Backend.** Event reservation functionality, API development and organization of application services. *PHP, REST concepts.* [Repository](https://github.com/NOUR479/event-reservation-api)
-- **My-Shop | Full-stack e-commerce.** Online shopping application combining a frontend, backend services and relational data management. *JavaScript, React, Node.js, PostgreSQL.* [Repository](https://github.com/NOUR479/My-Shop)
+**Stack :** scikit-learn, imbalanced-learn, SHAP, Pandas | [Dépôt](https://github.com/NOUR479/Projet-readmission-diabetiques-DataScience)
 
 ---
 
-## Technical Skills
+### GRU Temperature Forecasting
 
-| Area | Skills |
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Time Series](https://img.shields.io/badge/S%C3%A9ries_temporelles-0EA5E9?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+
+Prévision de température univariée avec un réseau **GRU** (TensorFlow/Keras).
+
+- Fenêtre glissante de 30 pas, découpage chronologique train/test, normalisation MinMax.
+- Modèle GRU(32) + Dense(1), évalué par MAE, MSE, RMSE et comparé à une baseline naïve.
+
+**Stack :** TensorFlow/Keras, NumPy, Pandas, scikit-learn | [Dépôt](https://github.com/NOUR479/GRU-Deep-Learning)
+
+---
+
+### CodeGuardian AI
+
+![LLM](https://img.shields.io/badge/LLM-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+Application de débogage Python basée sur l'API **Gemini** : diagnostics JSON structurés, explication des causes, corrections proposées et génération de tests pour les valider. Tableau de bord Streamlit avec export des rapports.
+
+**Stack :** Python, Gemini API, Streamlit | [Dépôt](https://github.com/NOUR479/CodeGuardian)
+
+---
+
+### Autres projets
+
+- 📱 **KidsCamp** : application Android (Kotlin, XML). [Dépôt](https://github.com/NOUR479/KidsCamp)
+- 🔌 **Event Reservation API** : API REST de réservation d'événements (PHP). [Dépôt](https://github.com/NOUR479/event-reservation-api)
+- 🛒 **My-Shop** : e-commerce full-stack (React, Node.js, PostgreSQL). [Dépôt](https://github.com/NOUR479/My-Shop)
+
+---
+
+## 🛠️ Compétences
+
+| Domaine | Technologies |
 |---|---|
-| **Programming languages** | Python, Java, Kotlin, JavaScript, TypeScript, PHP, C#, SQL |
-| **AI and data science** | Machine Learning, Deep Learning, Computer Vision, Semantic Segmentation, Time-Series Forecasting, Recurrent Neural Networks (GRU), LLM integration, RAG fundamentals, scikit-learn, SHAP, model evaluation |
-| **AI frameworks and deployment** | PyTorch, TensorFlow/Keras, ONNX, ONNX Runtime, Google Gemini API, structured LLM outputs, prompt engineering, model inference |
-| **Web and backend** | React, Node.js, REST APIs, PHP, Streamlit, PostgreSQL, full-stack development |
-| **Mobile** | Android, Kotlin, Android Studio |
-| **Tools and practices** | Git, GitHub, Docker fundamentals, automated testing, API integration, environment variables, Jupyter, Google Colab, CUDA |
+| **Langages** | <img src="https://skillicons.dev/icons?i=py,cs,java,kotlin,js,ts,php" height="32" alt="Langages"/> |
+| **IA et data** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,pandas,numpy" height="32" alt="IA"/> <br/> Machine Learning, Deep Learning, Computer Vision, séries temporelles, LLM, RAG (bases), ONNX, Gemini API, évaluation de modèles |
+| **.NET** | <img src="https://skillicons.dev/icons?i=dotnet,cs,blazor,visualstudio" height="32" alt=".NET"/> <br/> ASP.NET Core, Blazor WebAssembly, Entity Framework Core, SignalR, xUnit, Clean Architecture |
+| **Web et backend** | <img src="https://skillicons.dev/icons?i=react,nodejs,postgres,sqlite" height="32" alt="Web"/> <br/> API REST, JWT, Streamlit, Three.js |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" height="32" alt="Mobile"/> |
+| **Outils et pratiques** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode" height="32" alt="Outils"/> <br/> OpenTelemetry, tests automatisés, tests de mutation, Jupyter, Google Colab, CUDA |
 
 ---
 
-## Goals
+## 🎯 Objectifs
 
-- Build practical AI applications that solve real-world problems.
-- Explore LLM-powered systems, retrieval-augmented generation (RAG) and AI-assisted development.
-- Deepen my understanding of deep learning architectures and reliable model evaluation.
-- Write software that is maintainable, tested, reproducible and performant.
-- Join a PFE internship on challenging AI or Software Engineering projects.
+- Concevoir des applications d'IA utiles, qui répondent à de vrais problèmes.
+- Approfondir les systèmes basés sur les LLM et le RAG.
+- Écrire du code maintenable, testé et reproductible.
+- Rejoindre un stage PFE sur des projets d'IA ou de génie logiciel ambitieux.
 
 ---
 
-## Contact
+## 📫 Contact
 
-I am glad to connect with software engineers, researchers, developers and teams building useful and reliable technology.
-
-- **LinkedIn:** [Nourelhouda Louhichi](https://www.linkedin.com/in/nourelhouda-louhichi-736857283)
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nourelhouda-louhichi-736857283)
-
-- **GitHub:** [NOUR479](https://github.com/NOUR479)
-- [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUR479)
+<a href="https://www.linkedin.com/in/nourelhouda-louhichi-736857283"><img src="https://img.shields.io/badge/LinkedIn-Nourelhouda_Louhichi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/NOUR479"><img src="https://img.shields.io/badge/GitHub-NOUR479-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
