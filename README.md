@@ -71,7 +71,7 @@ Jeu éducatif 3D pour enfants de 6 à 10 ans (maths, lecture, logique, sciences 
 - Sécurité et vie privée : JWT, hachage PBKDF2, limitation de débit, export et suppression des données (RGPD).
 - Qualité : **181 tests automatisés**, tests de mutation (Stryker.NET), CI GitHub Actions, observabilité OpenTelemetry, 11 Architecture Decision Records.
 
-**Stack :** C# 14, .NET 10, ASP.NET Core, Blazor WebAssembly, EF Core, PostgreSQL, SignalR, OpenTelemetry, Three.js, Docker | [Dépôt](https://github.com/NOUR479/EduQuest)
+**Stack :** C# 14, .NET 10, ASP.NET Core, Blazor WebAssembly, EF Core, PostgreSQL, SignalR, OpenTelemetry, Three.js, Docker | [Dépôt](https://github.com/NOUR479/EduQuest-Island)
 
 ---
 
